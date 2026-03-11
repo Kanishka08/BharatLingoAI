@@ -1,0 +1,13 @@
+langchain==0.2.16
+langchain-core==0.2.38
+langchain-groq==0.1.5
+langchain-community
+langsmith>=0.1.75
+
+streamlit==1.37.0
+python-dotenv
+
+fastapi
+uvicorn
+
+ipykernel
